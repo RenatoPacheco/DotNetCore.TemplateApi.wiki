@@ -1,8 +1,8 @@
 ## .NET Core 3.1.0
 
-* [Home](./Core-V3/Home.md)
-  * [Json](./Core-V3/Json.md)
-  * [Teste](./Core-V3/Teste.md)
+* [Home](https://github.com/RenatoPacheco/DotNetCore.TemplateApi/wiki/Core-V3-Home.md)
+* [Json](https://github.com/RenatoPacheco/DotNetCore.TemplateApi/wiki/Core-V3-Json.md)
+* [Teste](https://github.com/RenatoPacheco/DotNetCore.TemplateApi/wiki/Core-V3-Teste.md)
 
 ## .NET Core 6.0.0
 
